@@ -5,8 +5,9 @@
     * Automate pre-commit execution of code sniffer and if necessary http://cs.sensiolabs.org/
 
 * 23rd July - 9th August
-    * Fix CodeSniffer warnings in all files 
-    * Add PSR- 4 autoloading
+    * Fix CodeSniffer warnings in all files
+    * Add logging for errors and warnings according to PSR 3, all files
+    
 
 
 **Milestone 1 : 100% files fixed for Codesniffer and PSR 3 issues**
@@ -14,8 +15,8 @@
 ####10th August – 4th September: Post-Midterm
 
 * 10th August - 15th August
-    * Add logging for errors and warnings according to PSR 3, all files
     * Add logging for user events
+    * Add PSR- 4 autoloading
 
 * 17th August – 22nd August
     * Add test line coverage reporting
@@ -31,6 +32,5 @@
 During the project may occur new challenges and ideas.
 
     
-
 
 
